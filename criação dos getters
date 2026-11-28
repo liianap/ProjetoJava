@@ -1,0 +1,23 @@
+package src;
+
+public class CPU {
+    private String marca;
+    private double frequenciaGHz;
+     
+    public String descricao() {
+        return marca + " " + frequenciaGHz + " GHz";
+    }
+
+    public String getMarca() {
+        return marca;
+    }
+
+    public double getFrequenciaGHz() {
+        return frequenciaGHz;
+    }
+
+    public CPU(String marca, double frequenciaGHz) {
+    	this.marca = marca;
+    	this.frequenciaGHz = frequenciaGHz;
+    }
+}
